@@ -99,7 +99,7 @@ function App() {
         setLocation({ lat: latitude, lng: longitude });
         fetchRestaurants(latitude, longitude);
       },
-      (error) => {
+      () => {
         setLoading(false);
         setErrorMsg('位置情報の取得に失敗しました。位置情報の利用を許可してください。');
       }
